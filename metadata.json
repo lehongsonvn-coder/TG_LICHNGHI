@@ -1,0 +1,6 @@
+{
+  "name": "Đăng ký ngày nghỉ",
+  "description": "Ứng dụng giúp nhân viên chủ động đăng ký ngày nghỉ hàng tuần và quản lý lịch nghỉ tiện lợi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
